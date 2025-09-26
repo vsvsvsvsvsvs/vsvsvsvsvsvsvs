@@ -5,7 +5,7 @@ int main() {
   int a, b;
   cin >> a >> b;
   while (1.0 * clock() / CLOCKS_PER_SEC < a + b) {
-    map<int, int> mp;
+    cout << 1 << "\n";
   }
   cout << std::round(1.0 * clock() / CLOCKS_PER_SEC) << "\n";
 }
